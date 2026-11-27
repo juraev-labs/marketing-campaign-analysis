@@ -1,8 +1,6 @@
 # Marketing Campaign Dashboard (Power BI + Python)
 
-![Marketing Overview page](screenshots/overview.png)
-
-![Customer Insights page](screenshots/customer_insights.png)
+![Marketing Overview page](screenshots/overview.png) ![Customer Insights page](screenshots/customer_insights.png)
 
 ## Summary
 
